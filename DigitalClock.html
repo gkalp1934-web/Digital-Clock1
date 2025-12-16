@@ -1,0 +1,19 @@
+<html>
+    <body>
+        <h2> Digital Clock</h2>
+        <h1 id="time"> </h1>
+        <script>
+            // Function to update time every second
+            function updateClock()
+            {
+                  let now = new Date(); //current date and time
+                  let timeString = now.toLocaleTimeString(); //format time
+                  document.getElementById("time").innerText=timeString;
+
+            }
+             updateClock();
+        
+                  setInterval(updateClock,1000);   // 1000 = time in milisecond // 1000milisecond = 1 second times chnages after every second
+        </script>
+    </body>
+</html>
